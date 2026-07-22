@@ -2,7 +2,6 @@
 
 ## About Me
 - 💻 Software Developer
-- 🌱 Learning Generative AI and LLMs
 - 📫 Email: 223bhakti0079@gmail.com
 
 ## Connect with Me
