@@ -1,4 +1,4 @@
-# Hi 👋, I'm Bhakti Jain
+# Hi, I'm Bhakti Jain!
 
 ## About Me
 - 💻 Software Developer
